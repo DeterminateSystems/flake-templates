@@ -63,13 +63,12 @@
 
       # Nix formatter
 
-      # This applies the formatter that follows RFC 166, which defines a standard format:
-      # https://github.com/NixOS/rfcs/pull/166
+      # This formats all Nix files in the project according to the standard Nix format
 
       # To format all Nix files:
-      # git ls-files -z '*.nix' | xargs -0 -r nix fmt
+      # nix fmt
       # To check formatting:
-      # git ls-files -z '*.nix' | xargs -0 -r nix develop --command nixfmt --check
-      formatter = forEachSupportedSystem ({ pkgs, ... }: pkgs.nixfmt);
+      # nix fmt -- --ci
+      formatter = forEachSupportedSystem ({ pkgs, ... }: pkgs.nixfmt-tree);
     };
 }
