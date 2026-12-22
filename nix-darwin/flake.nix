@@ -143,9 +143,7 @@
 
       # Nix formatter
 
-      # This uses nixfmt-tree, which runs nixfmt across the whole project using treefmt.
-      # nixfmt applies the formatter that follows RFC 166, which defines a standard format:
-      # https://github.com/NixOS/rfcs/pull/166
+      # This formats all Nix files in the project according to the standard Nix format
 
       # To format all Nix files:
       # nix fmt
